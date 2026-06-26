@@ -1,0 +1,268 @@
+.order-tracking-detail {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+}
+
+.back-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #cbd6ff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.tracking-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+}
+
+.tracking-header h1 {
+  margin: 0 0 1rem 0;
+  font-size: 2.2rem;
+}
+
+.order-id {
+  color: #a9bbff;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.status-badge.status-pending {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+}
+
+.status-badge.status-confirmed {
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196f3;
+}
+
+.status-badge.status-processing {
+  background: rgba(156, 39, 176, 0.2);
+  color: #9c27b0;
+}
+
+.status-badge.status-shipped {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.status-badge.status-at_hub {
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196f3;
+}
+
+.status-badge.status-out_for_delivery {
+  background: rgba(255, 152, 0, 0.2);
+  color: #ff9800;
+}
+
+.status-badge.status-delivered {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.status-badge.status-cancelled {
+  background: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+
+.tracking-container {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+}
+
+.shipping-details {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  height: fit-content;
+  position: sticky;
+  top: 90px;
+}
+
+.shipping-details h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+}
+
+.address-box {
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid #4ec3ff;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.address-box p {
+  margin: 0.5rem 0;
+  color: #d1dbff;
+  line-height: 1.6;
+}
+
+.support-section {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.support-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #eff5ff;
+}
+
+.support-section p {
+  margin: 0 0 1rem 0;
+  font-size: 0.9rem;
+  color: #d1dbff;
+}
+
+.support-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #7b89ff, #4ec3ff);
+  color: #081029;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.support-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(78, 195, 255, 0.3);
+}
+
+.support-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.support-link {
+  display: inline-block;
+  color: #cbd6ff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.support-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.support-form {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.support-form label {
+  font-weight: 600;
+  color: #d8dcf8;
+}
+
+.support-form input,
+.support-form textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  color: #f8fbff;
+  padding: 0.9rem;
+}
+
+.support-form textarea {
+  min-height: 120px;
+}
+
+.support-error,
+.support-success {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+}
+
+.support-error {
+  background: rgba(244, 67, 54, 0.12);
+  color: #ffcdd2;
+}
+
+.support-success {
+  background: rgba(76, 175, 80, 0.12);
+  color: #c8e6c9;
+}
+
+.support-submit-btn {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4ec3ff, #7b89ff);
+  color: #081029;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.support-submit-btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .tracking-container {
+    grid-template-columns: 1fr;
+  }
+
+  .shipping-details {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .order-tracking-detail {
+    padding: 1rem;
+  }
+
+  .tracking-header {
+    padding: 1.5rem;
+  }
+
+  .tracking-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .address-box {
+    padding: 0.75rem;
+  }
+}

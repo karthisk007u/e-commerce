@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 16px;
+  background: radial-gradient(circle at top, rgba(86, 100, 255, 0.16), transparent 35%),
+    radial-gradient(circle at 20% 20%, rgba(86, 216, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #0b1221 0%, #070c16 100%);
+  color: #eef2ff;
+  min-height: 100vh;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background-attachment: fixed;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-shell {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  flex: 1;
+}
+
+.glass-card {
+  width: min(100%, 460px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+  border-radius: 28px;
+  padding: 2rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.small-card {
+  max-width: 420px;
+}
+
+.card-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  letter-spacing: -0.03em;
+}
+
+.card-intro p {
+  margin: 0;
+  line-height: 1.75;
+  color: #d9e1ff;
+  opacity: 0.88;
+}
+
+.login-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-control {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.form-control label {
+  font-size: 0.95rem;
+  color: #d8dcf8;
+}
+
+.form-control input[type='email'],
+.form-control input[type='password'],
+.form-control input[type='text'],
+.form-control input[type='number'],
+.form-control select {
+  width: 100%;
+  min-height: 52px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 1rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f8fbff;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.form-control input:focus,
+.form-control select:focus {
+  outline: none;
+  border-color: rgba(129, 178, 255, 0.8);
+  transform: translateY(-1px);
+}
+
+.form-control select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23a9bbff' d='M1 4l5 4 5-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+}
+
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-field input {
+  padding-right: 100px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #a9bbff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #cbd6ff;
+  font-size: 0.95rem;
+}
+
+.checkbox-label input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #6b8bff;
+}
+
+.text-link {
+  color: #b7d4ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.text-link:hover {
+  color: #eff5ff;
+}
+
+.primary-button,
+.add-to-cart-btn,
+.buy-now-btn,
+.checkout-btn,
+.place-order-btn {
+  width: 100%;
+  min-height: 54px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #7b89ff, #4ec3ff);
+  color: #081029;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button:hover:not(:disabled),
+.add-to-cart-btn:hover,
+.buy-now-btn:hover,
+.checkout-btn:hover,
+.place-order-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 20px 30px rgba(78, 195, 255, 0.35);
+}
+
+.primary-button:disabled,
+.add-to-cart-btn:disabled,
+.buy-now-btn:disabled,
+.checkout-btn:disabled,
+.place-order-btn:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.form-footer {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #d1dbff;
+  text-align: center;
+}
+
+.field-error,
+.api-error {
+  color: #ff8aa1;
+  font-size: 0.9rem;
+}
+
+.api-error {
+  padding: 0.8rem 1rem;
+  border-radius: 16px;
+  background: rgba(255, 138, 161, 0.12);
+}
+
+.error-banner {
+  padding: 1rem;
+  border-radius: 16px;
+  background: rgba(255, 138, 161, 0.12);
+  color: #ff8aa1;
+  margin-bottom: 1rem;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #d1dbff;
+}
+
+@media (max-width: 520px) {
+  .glass-card {
+    padding: 1.5rem;
+  }
+
+  .password-field input {
+    padding-right: 84px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .text-link {
+    align-self: flex-start;
+  }
+}
+

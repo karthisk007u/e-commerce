@@ -1,0 +1,241 @@
+.order-confirmation {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.confirmation-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 3rem;
+  max-width: 600px;
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin: 0 0 1rem 0;
+  animation: success-bounce 0.6s ease-out;
+}
+
+@keyframes success-bounce {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.confirmation-card h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2.2rem;
+  color: #4caf50;
+}
+
+.success-message {
+  margin: 0 0 2rem 0;
+  color: #d1dbff;
+  line-height: 1.6;
+}
+
+.order-details {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  text-align: left;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row span {
+  color: #cbd6ff;
+}
+
+.detail-row .value {
+  color: #eff5ff;
+  font-weight: 600;
+}
+
+.detail-row .status {
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.detail-row .status-pending {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+}
+
+.detail-row .status-processing {
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196f3;
+}
+
+.detail-row .status-shipped {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.detail-row .status-delivered {
+  background: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.detail-row .status-cancelled {
+  background: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+
+.detail-row .total {
+  color: #4ec3ff;
+  font-size: 1.2rem;
+}
+
+.order-items {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.order-items h3 {
+  margin: 0 0 1rem 0;
+  color: #eff5ff;
+}
+
+.order-items .item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: #d1dbff;
+}
+
+.order-items .item:last-child {
+  border-bottom: none;
+}
+
+.order-items .item-image {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.order-items .item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+  text-align: left;
+}
+
+.order-items .item-name {
+  font-weight: 500;
+  color: #eff5ff;
+  font-size: 0.95rem;
+}
+
+.order-items .item-qty {
+  font-size: 0.85rem;
+  color: #8896c9;
+}
+
+.order-items .item-total {
+  color: #4ec3ff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.shipping-info {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  text-align: left;
+}
+
+.shipping-info h3 {
+  margin: 0 0 1rem 0;
+  color: #eff5ff;
+}
+
+.shipping-info p {
+  margin: 0;
+  color: #d1dbff;
+  line-height: 1.8;
+}
+
+.action-buttons {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.view-orders-btn,
+.continue-shopping-btn {
+  padding: 0.8rem 2rem;
+  background: linear-gradient(135deg, #7b89ff, #4ec3ff);
+  color: #081029;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.view-orders-btn:hover,
+.continue-shopping-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(78, 195, 255, 0.3);
+}
+
+.confirmation-note {
+  margin: 1.5rem 0 0 0;
+  color: #8896c9;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .confirmation-card {
+    padding: 1.5rem;
+  }
+
+  .success-icon {
+    font-size: 3rem;
+  }
+
+  .confirmation-card h1 {
+    font-size: 1.8rem;
+  }
+
+  .order-details,
+  .order-items,
+  .shipping-info {
+    padding: 1rem;
+  }
+}
